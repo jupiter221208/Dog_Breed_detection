@@ -3,6 +3,8 @@ import tensorflow as tf
 from tensorflow.keras.preprocessing import image
 import numpy as np
 
+import utils.transport
+import utils.session
 # Load the trained model
 model = tf.keras.models.load_model("dogclassification.h5")
 
